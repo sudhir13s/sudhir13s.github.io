@@ -24,6 +24,12 @@ This feels like a good product to experiment with. Let's see where it takes me.
 
 It's very hard to know what's going on in AI, because it's scattered through so many places: newsletters, YouTube videos, talks, universities, Twitter. So I built one place for it: models, benchmarks, papers, news, GPUs, and software. Agents keep it up to date using free LLM APIs for now. Later, I'll self-host an open-source LLM.
 
+### [startup-resources-free](https://github.com/sudhir13s/startup-resources-free)
+
+*Sep 2026*
+
+When you start a side project or your startup journey, it's very hard to know what you can get for free, because the free tiers, credits, and grants are spread across so many sites. So I built one dashboard for it: cloud, GPUs, AI APIs, databases, startup credits, and grants. I try to keep the data up to date using free LLM APIs only. But I'll explore more and keep updating it. 
+
 ### [miniAgent](https://github.com/sudhir13s/miniAgent)
 
 *Nov 2026*
