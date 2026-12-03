@@ -22,11 +22,11 @@ This feels like a good product to experiment with. Let's see where it takes me.
 
 *Jul 2026 – Present*
 
-It's very hard to know what's going on in AI, because it's scattered through so many places: newsletters, YouTube videos, talks, universities, Twitter. So I built one place for it: models, benchmarks, papers, news, hardware, and software. Agents keep it up to date using a self-hosted, open-source LLM.
+It's very hard to know what's going on in AI, because it's scattered through so many places: newsletters, YouTube videos, talks, universities, Twitter. So I built one place for it: models, benchmarks, papers, news, GPUs, and software. Agents keep it up to date using free LLM APIs for now. Later, I'll self-host an open-source LLM.
 
 ### [miniAgent](https://github.com/sudhir13s/miniAgent)
 
-*Jul 2026*
+*Nov 2026*
 
 I wanted to explore what goes inside LangChain, LangGraph, Google ADK, and the OpenAI and Anthropic software development kits (SDKs), so I implemented a mini version to learn how multi-agents work inside. You can swap model providers without changing your code.
 
